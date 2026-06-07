@@ -126,17 +126,28 @@ Email Notification
 ## Screenshots
 
 ### Terraform Deployment
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/Terraform%20Apply%20Success.png
+
+### EC2
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/EC2%20instance.png
 
 ### IAM User
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/IAM%20User.png
 
 ### IAM Group
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/IAM%20Group.png
 
 ### SNS Subscription
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/AWS%20SNS%20Topic%20copy.png
+
+### SSN Code
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/sns%20code.png
 
 ### CloudWatch Alarm
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/Cloudwatch%20alarm.png
 
 ### Email Notification
-
+https://github.com/sumukhsm/sumukhsm-aws-iam-cloudwatch-monitoring/blob/main/Screenshots/Subscription%20confirmed.png
 ---
 
 ## Learning Outcomes
